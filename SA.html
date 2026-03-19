@@ -1,0 +1,205 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Despedida Plantel 34</title>
+
+<style>
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f8ff);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #CC0000, #CC0000);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+/* NAV */
+nav {
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #CC0000;
+    transform: scale(1.1);
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    animation: fadeUp 1s ease;
+}
+
+/* LISTAS */
+ul li, ol li {
+    margin: 10px 0;
+}
+
+/* GALERÍA */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria img {
+    width: 200px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Despedida del Plantel 34</h1>
+    <p>Un capítulo termina, pero los recuerdos quedan</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#contactos">Contactos</a>
+    <a href="#galeria">Galería</a>
+</nav>
+
+<section id="inicio">
+    <div class="card">
+        <h2>Nuestro último año 🎓</h2>
+        <p>
+            Este sitio web representa todos los momentos que vivimos juntos en el 
+            Colegio de Bachilleres Plantel 34. Aquí quedarán guardados nuestros recuerdos,
+            risas y experiencias que nunca olvidaremos.
+        </p>
+
+        <h3>Momentos inolvidables</h3>
+        <ul>
+            <li>Amistades verdaderas</li>
+            <li>Risas en clase</li>
+            <li>Aprendizajes importantes</li>
+            <li>Experiencias únicas</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contactos">
+    <div class="card">
+        <h2>Contactos de amigos</h2>
+
+        <ol>
+            <li>Fernanda - 9331125168</li>
+            <li>Priscila - 9334067592</li>
+            <li>Keillen - 9331330309</li>
+            <li>Nestor - 9332097023</li>
+        </ol>
+
+        <p>La amistad no termina aquí, seguimos en contacto</p>
+    </div>
+</section>
+
+<section id="galeria">
+    <div class="card">
+        <h2>Galería de recuerdos</h2>
+
+        <div class="galeria">
+            <img src="Recuerdos/foto3.jpg">
+        <img src="Recuerdos/foto4.jpg">
+        <img src="Recuerdos/foto5.jpg">
+        <img src="Recuerdos/foto7.jpg">
+        <img src="Recuerdos/foto8.jpg">
+        <img src="Recuerdos/foto9.jpg">
+        <img src="Recuerdos/foto10.jpg">
+        <img src="Recuerdos/foto11.jpg">
+        <img src="Recuerdos/foto12.jpg">
+        <img src="Recuerdos/foto15.jpg">
+        <img src="Recuerdos/foto16.jpg">
+        <img src="Recuerdos/foto18.jpg">
+        <img src="Recuerdos/foto19.jpg">
+        <img src="Recuerdos/foto20.jpg">
+        <img src="Recuerdos/foto21.jpg">
+        <img src="Recuerdos/foto22.jpg">
+        <img src="Recuerdos/foto23.jpg">
+        </div>
+
+        <p>Estos momentos quedarán para siempre en nuestra memoria y corazon, no es un adios es un hasta pronto</p>
+    </div>
+</section>
+
+<footer>
+    <p>Creado por: NUVIA ITZEL ANGULO ALEJANDRO</p>
+</footer>
+
+</body>
+</html>
